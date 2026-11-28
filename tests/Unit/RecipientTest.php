@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 use App\Enums\RecipientGroup;
 use App\Models\Recipient;
 use Carbon\CarbonImmutable;
