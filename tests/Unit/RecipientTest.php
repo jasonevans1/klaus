@@ -53,3 +53,7 @@ it('moves a Feb 29 birthday to Feb 28 in non-leap years', function () {
     expect($r->nextBirthday(CarbonImmutable::create(2025, 1, 1))->toDateString())->toBe('2025-02-28')
         ->and($r->nextBirthday(CarbonImmutable::create(2024, 1, 1))->toDateString())->toBe('2024-02-29');
 });
+
+it('has no birthday label when only a year is set', function () {
+    expect((new Recipient(['birthday_year' => 1990]))->birthdayLabel())->toBeNull();
+});
